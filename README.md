@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**AZUSA12332/AZUSA12332** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm haruto ✨
 
-Here are some ideas to get you started:
+*Coding, tinkering, and building fun things — with a rainbow-haired catgirl supervising nearby.* 🐱🌈
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+- 🔭 Currently exploring interesting tools, automations & creative projects
+- 💬 Always down for neat ideas and clean code
+- ✨ Home base maintained with a little help from **Gemini 喵**
